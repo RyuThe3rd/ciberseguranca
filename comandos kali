@@ -1,0 +1,1 @@
+<?php // Código de teste para auditoria técnica SAST $target = $_REQUEST['ip']; $cmd = shell_exec('ping -c 3 ' . $target); echo "<pre>{$cmd}</pre>"; ?>
